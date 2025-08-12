@@ -1,2 +1,12 @@
-# Agro-app-
-um aplicativo para agronomia que ajude produtores a calcular adubação, calagem, e doses de defensivos para culturas como soja, milho, sorgo e trigo.
+# Agro App - Cálculos Agronômicos
+
+Este projeto contém funções para cálculos básicos de:
+
+- Calagem
+- Adubação NPK
+- Dose de defensivos
+
+## Como usar
+
+```bash
+python main.py
